@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="440" viewBox="0 0 860 440">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="190" y="34" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2933">Top Logistic Model Coefficients</text>
+<text x="178" y="84.3" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">days_since_last_event</text>
+<rect x="190" y="70" width="630.0" height="21" rx="3" fill="#6b5b95"/>
+<text x="828.0" y="84.3" font-family="Arial, sans-serif" font-size="13" fill="#111827">1.06</text>
+<text x="178" y="117.3" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">recency_days</text>
+<rect x="190" y="103" width="244.1" height="21" rx="3" fill="#6b5b95"/>
+<text x="442.1" y="117.3" font-family="Arial, sans-serif" font-size="13" fill="#111827">0.41</text>
+<text x="178" y="150.3" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">monetary_value</text>
+<rect x="190" y="136" width="159.9" height="21" rx="3" fill="#6b5b95"/>
+<text x="357.9" y="150.3" font-family="Arial, sans-serif" font-size="13" fill="#111827">0.27</text>
+<text x="178" y="183.3" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">active_days</text>
+<rect x="190" y="169" width="125.2" height="21" rx="3" fill="#6b5b95"/>
+<text x="323.2" y="183.3" font-family="Arial, sans-serif" font-size="13" fill="#111827">0.21</text>
+<text x="178" y="216.3" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">category_diversity</text>
+<rect x="190" y="202" width="119.1" height="21" rx="3" fill="#6b5b95"/>
+<text x="317.1" y="216.3" font-family="Arial, sans-serif" font-size="13" fill="#111827">0.20</text>
+<text x="178" y="249.3" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">return_rate</text>
+<rect x="190" y="235" width="112.7" height="21" rx="3" fill="#6b5b95"/>
+<text x="310.7" y="249.3" font-family="Arial, sans-serif" font-size="13" fill="#111827">0.19</text>
+<text x="178" y="282.3" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">event_count</text>
+<rect x="190" y="268" width="98.5" height="21" rx="3" fill="#6b5b95"/>
+<text x="296.5" y="282.3" font-family="Arial, sans-serif" font-size="13" fill="#111827">0.17</text>
+<text x="178" y="315.3" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">tenure_days</text>
+<rect x="190" y="301" width="66.6" height="21" rx="3" fill="#6b5b95"/>
+<text x="264.6" y="315.3" font-family="Arial, sans-serif" font-size="13" fill="#111827">0.11</text>
+<text x="178" y="348.3" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">avg_order_value</text>
+<rect x="190" y="334" width="52.5" height="21" rx="3" fill="#6b5b95"/>
+<text x="250.5" y="348.3" font-family="Arial, sans-serif" font-size="13" fill="#111827">0.09</text>
+<text x="178" y="381.3" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">campaign_click_rate</text>
+<rect x="190" y="367" width="52.5" height="21" rx="3" fill="#6b5b95"/>
+<text x="250.5" y="381.3" font-family="Arial, sans-serif" font-size="13" fill="#111827">0.09</text>
+</svg>

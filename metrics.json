@@ -1,0 +1,85 @@
+{
+  "baseline": {
+    "test": {
+      "accuracy": 0.5,
+      "f1": 0.0,
+      "fn": 168,
+      "fp": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "roc_auc": 0.5,
+      "specificity": 1.0,
+      "threshold": 0.5,
+      "tn": 168,
+      "tp": 0
+    },
+    "validation": {
+      "accuracy": 0.5625,
+      "f1": 0.0,
+      "fn": 147,
+      "fp": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "roc_auc": 0.5,
+      "specificity": 1.0,
+      "threshold": 0.5,
+      "tn": 189,
+      "tp": 0
+    }
+  },
+  "business_threshold_assumption": "TP save value=22, FP outreach cost=4, FN missed opportunity cost=12.",
+  "churn_rate": {
+    "test": 0.5,
+    "train": 0.4699,
+    "validation": 0.4375
+  },
+  "final_model": {
+    "test": {
+      "accuracy": 0.5506,
+      "f1": 0.6899,
+      "fn": 0,
+      "fp": 151,
+      "precision": 0.5266,
+      "recall": 1.0,
+      "roc_auc": 0.8632,
+      "specificity": 0.1012,
+      "threshold": 0.12,
+      "tn": 17,
+      "tp": 168
+    },
+    "train": {
+      "accuracy": 0.5185,
+      "f1": 0.6593,
+      "fn": 7,
+      "fp": 825,
+      "precision": 0.4939,
+      "recall": 0.9914,
+      "roc_auc": 0.8355,
+      "specificity": 0.0993,
+      "threshold": 0.12,
+      "tn": 91,
+      "tp": 805
+    },
+    "validation": {
+      "accuracy": 0.494,
+      "f1": 0.6336,
+      "fn": 0,
+      "fp": 170,
+      "precision": 0.4637,
+      "recall": 1.0,
+      "roc_auc": 0.8221,
+      "specificity": 0.1005,
+      "threshold": 0.12,
+      "tn": 19,
+      "tp": 147
+    }
+  },
+  "rows": {
+    "test": 336,
+    "train": 1728,
+    "validation": 336
+  },
+  "selected_threshold": 0.12,
+  "snapshot_date": "2025-09-30",
+  "source": "Loaded user-provided CSV files from data/raw."
+}
